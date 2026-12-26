@@ -201,3 +201,7 @@ tdd and prod share one runtime.
 
 MIT for the code and for what the project itself made: [LICENSE](LICENSE). The Scripture text is not the
 project's: [NOTICE](NOTICE).
+
+## Commit authorship
+
+Copyright law requires a human author, so commit authorship records the person who made the commit. Install the hooks with `pre-commit install`.
