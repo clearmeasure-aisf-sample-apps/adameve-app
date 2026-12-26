@@ -34,7 +34,7 @@ env:
 jobs:
   build:
     name: Integration build
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     # 126 browser tests on three device profiles, with WebGL drawn in software: a run takes about 20 minutes and
     # was cancelled at 30 once (2026-10-10).
     timeout-minutes: 45
@@ -83,7 +83,7 @@ jobs:
     name: Build result
     needs: [build]
     if: always()
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
       - name: The integration build succeeded
